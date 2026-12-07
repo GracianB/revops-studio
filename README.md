@@ -17,6 +17,8 @@
 
 ## What RevOps Studio is for
 
+**A small independent systems studio for teams that need clearer operations, better data and decision workflows people can trust.** Start with the [sample-data demo](https://gracianb.github.io/revops-studio/demo.html), then [describe the operational problem](https://gracianb.github.io/revops-studio/#contacto) you want to examine.
+
 Most operational problems do not begin with a missing dashboard. They begin with repeated manual work, contradictory data, opaque ownership, scattered knowledge or decisions that no one can explain.
 
 **RevOps Studio explores how to turn those problems into practical workflows.** The public website presents a small independent services offer. The technical laboratory is a separate, browser-based demonstration of how operational reasoning and control mechanisms can work.
