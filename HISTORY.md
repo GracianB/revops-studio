@@ -745,7 +745,7 @@ No hidden backend pretending to be production.
 | [Professional Deck](https://gracianb.github.io/professional-deck/) | Customer Success, Data, Operations, career evidence |
 | [Project OHANA](https://github.com/GracianB/project-ohana) | Software engineering, simulation, testing, CI |
 | [Vórtice](https://github.com/GracianB/vortex) | WebGL, rendering, interaction |
-| [AiGoritmo](https://github.com/GracianB/aigoritmo) | Python, FastAPI, local AI |
+| AiGoritmo (privado/protegido) | Python, FastAPI, local AI |
 | [Systems Lab](https://github.com/GracianB/systems-lab) | Public systems experiments |
 
 ---
