@@ -2,6 +2,7 @@ name: validate
 
 on:
   push:
+    branches: ["main"]
   pull_request:
     branches: ["main"]
 
@@ -10,13 +11,14 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: validate-\${{ github.workflow }}-\${{ github.ref }}
+  group: validate-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   quality:
     # Playwright 1.58.2 Firefox is not available on ubuntu26.04-x64.
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
